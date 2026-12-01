@@ -4,8 +4,10 @@ Companion results for *Global Compensation, Local Damage: Revealing and Repairin
 
 ## Research contributors
 
-- **[Bowen Xu](https://github.com/Nyarlathoteppppp)** designed and ran the experiments, analysed the results, and wrote the original manuscript.
+- **[Bowen Xu](https://github.com/Nyarlathoteppppp)** designed and ran the experiments and analysed the results.
 - **[Benhuang Liu](https://github.com/steinsgo)** contributed to research discussions and brainstorming, helped validate the results, and revised the manuscript, including the explanation of how the global correction works.
+
+Bowen Xu and Benhuang Liu jointly wrote the manuscript and prepared the figures.
 
 ## Reproduce the results
 
