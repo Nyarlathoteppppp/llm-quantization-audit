@@ -1,0 +1,35 @@
+{
+  "benchmarks": {
+    "hellaswag": {
+      "repository": "Rowan/hellaswag",
+      "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "filename": "data/validation-00000-of-00001.parquet",
+      "file_sha256": "899813071e1e95efafec90f856e1987d2150fa4d020fc005df6962c259f660cd"
+    },
+    "mmlu": {
+      "repository": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "filename": "all/test-00000-of-00001.parquet",
+      "file_sha256": "74a41822ce7d3def56e1682f958469c04642a5336a5ce912fa375fdb90fb25d7"
+    }
+  },
+  "llama_checkpoint": {
+    "repo": "mlx-community/Llama-3.3-70B-Instruct-3bit",
+    "revision_prefix": "abc291ac"
+  },
+  "ripple_checkpoint": {
+    "repo": "frogggias/Ripple-65B-Preview-MLX-4bit",
+    "revision": "4a33b33f043f41a51ae7236edd440d64cfa7cc94"
+  },
+  "evaluation_log_sha256": {
+    "ripple_task_ladder": "b2bbc90ace038a3b27135a4f593560dc3e409635ce46b39e456848ba296d888f",
+    "ripple_repair_composition": "692140b6f973aecbfc988855f7657730233bfca7a4c488ca88f9fd7b3bfe71e2",
+    "llama_early_share": "f5e868367a7074f36d477e73d88c33a6d065c0952d0ce9532715bf359f5a12d4",
+    "ripple_denominator": "b0a676f35a28392c32f652188f393c2a5369e48c11e2fdb64c5086cf3e4be492"
+  },
+  "csv_sha256": {
+    "llama-documents.csv": "52853d787c432a7c1b4be852f9b603c8706617ca8b766b8f34b95b918bd228c4",
+    "ripple-6400.csv": "8b4bf36601f798b2c0a3d6f8f9e16d24daf33dd7b18acb26843b010495268eaa",
+    "ripple-denominator.csv": "de072324288cb6f196930bb481761cae2d111b7e1469c44f62bc690205b70fe8"
+  }
+}
