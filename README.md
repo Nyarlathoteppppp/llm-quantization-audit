@@ -2,6 +2,11 @@
 
 Companion results for *Global Compensation, Local Damage: Revealing and Repairing Early-Layer Quantisation Failures in Large Language Models*. The paired records in this repository let a reader check three experiments on a CPU without downloading model weights.
 
+## Research contributors
+
+- **[Bowen Xu](https://github.com/Nyarlathoteppppp)** designed and ran the experiments, analysed the results, and wrote the original manuscript.
+- **[Benhuang Liu](https://github.com/steinsgo)** contributed to research discussions and brainstorming, helped validate the results, and revised the manuscript, including the explanation of how the global correction works.
+
 ## Reproduce the results
 
 Run from the repository root with Python 3. The point estimates use the standard library. The confidence intervals use NumPy.
@@ -32,6 +37,8 @@ python3 scripts/paired_intervals.py
 `data/provenance.json` gives the pinned sources, data-file hashes and the hashes of the evaluation logs used to prepare the tables. The Ripple export script scores four answer choices from their token losses, normalises by character length on HellaSwag, and checks its choices against the frozen runs. The public tables carry IDs and reduced measurements. Benchmark prompts, candidate text, model weights and full token traces remain with their respective sources.
 
 ## Model repair utilities
+
+For the global correction (F), we divide the post-attention and post-feedforward normalisation weights in every layer of the released 4-bit Ripple-65B-Preview port by 0.95. The edited weights occupy the same space and run in the stock runtime.
 
 `scripts/hf_repair_release.py` extracts or applies exact tensor replacement patches for the global fold and the two-projection 5-bit repair. Use `python3 scripts/hf_repair_release.py --help` and its subcommand help for the required inputs. The utility needs a matching model export and receipts for extraction, or a base checkpoint and patch for application. The included CPU fixtures can be checked with `python3 -m pip install safetensors` followed by `python3 -m unittest discover -s scripts -p 'test_hf_repair_release.py'`.
 
