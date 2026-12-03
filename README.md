@@ -2,6 +2,12 @@
 
 Companion results for *Global Compensation, Local Damage: Revealing and Repairing Early-Layer Quantisation Failures in Large Language Models*. The paired records in this repository let a reader check three experiments on a CPU without downloading model weights.
 
+[Download the MLX repair patches](https://huggingface.co/Nyarlathoteppppp/Ripple-65B-MLX-repair-patches) · [Reproduce the results on CPU](#reproduce-the-results)
+
+On 6,400 HellaSwag and MMLU questions, raising the first two attention output projections to 5 bits improved accuracy from 73.53% to 76.84% with 12.5 MiB of additional weights. A global scalar repair reached 76.45% at the original weight size.
+
+![Ripple-65B MLX accuracy and added weight storage for the base and two repairs](assets/ripple-accuracy.png)
+
 ## Research contributors
 
 - **[Bowen Xu](https://github.com/Nyarlathoteppppp)** designed and ran the experiments and analysed the results.
